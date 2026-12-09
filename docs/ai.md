@@ -97,7 +97,7 @@
 |[Amazon CodeWhisperer](https://aws.amazon.com/cn/codewhisperer/)|一款可以帮助程序员更快、更安全地编写代码的工具，可以在他们的开发环境中实时提供代码建议和推荐。|
 |[KeepChatGPT](https://greasyfork.org/zh-CN/scripts/462804)|完美解决ChatGPT网络错误，不再频繁地刷新网页，足足省去10个多余的步骤。使用ChatGPT过程中更高效、更顺畅。|
 |[GPT Anywhere](https://jinay.dev/gpt-anywhere/)|通过快捷方式来呼出ChatGPT。可以在发邮件、写文档、写程序等几乎所有场合快速调取ChatGPT并生成所需要的内容，非常快捷高效。|
-|[Stable Diffusion Online](https://stablediffusionweb.com/)|一款AI图片生成在线工具，该工具会按提出的prompt生成图片。|
+|[Yeri AI (formerly Stable Diffusion Online)](https://yeri.ai/)|一款AI图片生成在线工具，该工具会按提出的prompt生成图片。|
 |[ChatGPT - 国内镜像站](https://www.ooopn.com/tool/chatgpt/)|一个ChatGPT国内镜像站收集网站。该网页收集了国内可用的ChatGPT镜像，并实时检测其状态。|
 |[chatgpt-enhancement-extension](https://github.com/sailist/chatgpt-enhancement-extension/releases)|一款ChatGPT增加工具，能够将ChatGPT 回复转换为 Markdown 格式，支持上传 PDF 文档让机器人回复，还能根据正则表达式自动提问。|
 |[Learn Prompting](https://learnprompting.org/zh-Hans/docs/intro)|一款开源的AI提示工程，旨在帮助大家更好地向机器人发出命令。该教程非常详细，从基础到进阶。prompt描述得越好越能得到自己需要的回复。|
